@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:05070f,45:0d1b3d,100:1f4fa8&height=300&section=header&text=DARSHAN%20CHABBI&fontSize=70&fontColor=e8f1ff&fontAlignY=42&animation=twinkling&desc=Co-founder%20%40%20Quantum%20Ready%20%C2%B7%20AI%20%26%20LLM%20Security%20%C2%B7%20Post-Quantum%20Readiness&descSize=18&descAlignY=62&stroke=4fc3f7&strokeWidth=1" alt="Darshan Chabbi"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05070f,45:0d1b3d,100:1f4fa8&height=280&section=header&text=DARSHAN%20CHABBI&fontSize=70&fontColor=e8f1ff&fontAlignY=38&animation=fadeIn&desc=Co-founder%20%40%20Quantum%20Ready%20%C2%B7%20AI%20%26%20LLM%20Security%20%C2%B7%20Post-Quantum%20Readiness&descSize=18&descAlignY=58" alt="Darshan Chabbi"/>
 
 <a href="https://github.com/DarshanC27">
 <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3000&pause=900&color=4FC3F7&center=true&vCenter=true&width=760&height=50&lines=%E2%9A%A1+The+storm+is+coming+for+today%E2%80%99s+encryption;%E2%9A%A1+Post-quantum+readiness+for+UK+organisations;%E2%9A%A1+Red-teaming+LLMs+and+RAG+pipelines;%E2%9A%A1+Web+%26+mobile+VAPT+%C2%B7+OWASP+%C2%B7+MITRE+ATT%26CK" alt="Typing SVG"/>
