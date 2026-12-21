@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="./assets/banner.svg" alt="Darshan Chabbi — Co-founder @ Quantum Ready · AI &amp; LLM Security · Post-Quantum Readiness"/>
+<img width="100%" src="https://raw.githubusercontent.com/DarshanC27/DarshanC27/output/storm.svg" alt="A living storm forged from my GitHub contributions: the hammer calls lightning down on my strongest days of the year"/>
+
+<sub>⚡ A living storm, re-forged every day from my real GitHub contributions. The hammer strikes the days I shipped the most. No two days are ever the same.</sub>
 
 <a href="https://github.com/DarshanC27">
 <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3000&pause=900&color=4FC3F7&center=true&vCenter=true&width=760&height=50&lines=%E2%9A%A1+The+storm+is+coming+for+today%E2%80%99s+encryption;%E2%9A%A1+Post-quantum+readiness+for+UK+organisations;%E2%9A%A1+Red-teaming+LLMs+and+RAG+pipelines;%E2%9A%A1+Web+%26+mobile+VAPT+%C2%B7+OWASP+%C2%B7+MITRE+ATT%26CK" alt="Typing SVG"/>

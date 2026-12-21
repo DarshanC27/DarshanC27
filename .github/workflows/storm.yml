@@ -1,0 +1,30 @@
+name: Forge the storm
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # every day: a new storm from the latest contributions
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["storm/**", ".github/workflows/storm.yml"]
+
+jobs:
+  forge:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Forge today's storm
+        run: python3 storm/forge.py DarshanC27 dist/storm.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
