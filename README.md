@@ -1,7 +1,7 @@
 <!--
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║                         ✦  DARSHAN  CHABBI  ✦                                ║
-║              AI Security Analyst  •  Cybersecurity Researcher                ║
+║       Co-founder @ Quantum Ready  •  AI & LLM Security  •  PQC Readiness     ║
 ║                              github.com/DarshanC27                           ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 -->
@@ -10,12 +10,12 @@
 
 <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ HEADER BANNER ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,50:1a1a2e,100:16213e&height=260&section=header&text=Darshan%20Chabbi&fontSize=72&fontColor=00ff9f&animation=fadeIn&fontAlignY=38&desc=%E2%9C%A6%20%20AI%20Security%20Analyst%20%E2%80%A2%20Cybersecurity%20Researcher%20%20%E2%9C%A6&descSize=18&descAlignY=58&descAlign=50" alt="Darshan Chabbi banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,50:1a1a2e,100:16213e&height=260&section=header&text=Darshan%20Chabbi&fontSize=72&fontColor=00ff9f&animation=fadeIn&fontAlignY=38&desc=%E2%9C%A6%20%20Co-founder%20%40%20Quantum%20Ready%20%E2%80%A2%20AI%20%26%20LLM%20Security%20%E2%80%A2%20Post-Quantum%20Readiness%20%20%E2%9C%A6&descSize=18&descAlignY=58&descAlign=50" alt="Darshan Chabbi banner"/>
 
 <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ TYPING ANIMATION ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
 
 <a href="https://github.com/DarshanC27">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00FF9F&center=true&vCenter=true&width=720&height=50&lines=%E2%9A%A1+Hunting+vulnerabilities+across+web%2C+mobile+%26+AI;%F0%9F%A4%96+LLM+Red-Teamer+%7C+RAG+Pipeline+Auditor;%F0%9F%9B%A1%EF%B8%8F+OWASP+Top+10+%E2%80%A2+MITRE+ATT%26CK+%E2%80%A2+ISO%2FIEC+27001;%F0%9F%8F%86+1st+Place+%E2%80%94+SheHacksSurrey+Hackathon+2026;%F0%9F%93%9C+EC-Council+C%7CCT+Certified+Practitioner" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00FF9F&center=true&vCenter=true&width=720&height=50&lines=%E2%9A%9B%EF%B8%8F+Co-founder+%40+Quantum+Ready+%E2%80%94+post-quantum+readiness;%E2%9A%A1+Hunting+vulnerabilities+across+web%2C+mobile+%26+AI;%F0%9F%A4%96+LLM+Red-Teamer+%7C+RAG+Pipeline+Auditor;%F0%9F%9B%A1%EF%B8%8F+OWASP+Top+10+%E2%80%A2+MITRE+ATT%26CK+%E2%80%A2+ISO%2FIEC+27001;%F0%9F%8F%86+Winner+%E2%80%94+University+of+Surrey+Hackathon+2026;%F0%9F%A5%87+1st+Place+%E2%80%94+SheHacksSurrey+Hackathon+2026;%F0%9F%93%9C+EC-Council+C%7CCT+Certified+Practitioner" alt="Typing SVG"/>
 </a>
 
 <br />
@@ -42,18 +42,19 @@
 
 ```python
 class DarshanChabbi:
-    """AI Security Analyst building defenses for the next era of intelligent systems."""
+    """Co-founder building post-quantum readiness tooling, with a background in AI & LLM security."""
 
     def __init__(self):
         self.name        = "Darshan Chabbi"
-        self.role        = "AI Security Analyst"
-        self.company     = "Quinine Cybersecurity Ltd"
+        self.role        = "Co-founder"
+        self.company     = "Quantum Ready Ltd"
         self.location    = "Surrey, United Kingdom 🇬🇧"
         self.education   = "MSc Cybersecurity @ University of Surrey"
 
         self.specialties = [
-            "Web & Mobile VAPT",
+            "Post-Quantum Cryptography",
             "LLM / RAG Security",
+            "Web & Mobile VAPT",
             "Adversarial ML",
             "Network Auditing",
             "Threat Intelligence",
@@ -63,7 +64,7 @@ class DarshanChabbi:
         self.languages     = ["English", "Kannada", "Hindi"]
 
     def current_mission(self) -> str:
-        return "Breaking AI systems before adversaries do. 🛡️"
+        return "Getting UK organisations ready for post-quantum cryptography. ⚛️"
 
     def fun_fact(self) -> str:
         return "I find bugs the way most people find typos."
@@ -76,11 +77,11 @@ class DarshanChabbi:
 ## 🎯 &nbsp; Current Mission
 
 ```yaml
-🔬 Researching   : Adversarial attacks on Large Language Models & RAG pipelines
-🛠️  Building      : LLM red-teaming playbooks aligned with OWASP LLM Top 10
+🛠️  Building      : Quantum Ready — TLS / ML-KEM scanning mapped to NCSC 2028/2031/2035 and NIST FIPS 203/204/205
+🔬 Researching   : Adversarial attacks on LLMs & RAG pipelines (prompt injection, corpus poisoning)
 📚 Learning      : AI governance frameworks (NIST AI RMF, EU AI Act)
 🤝 Collaborating : Open to research partnerships in AI safety & adversarial ML
-💬 Ask me about  : Web/Mobile VAPT, Prompt Injection, RAG security
+💬 Ask me about  : Post-quantum migration, Web/Mobile VAPT, Prompt Injection, RAG security
 ⚡ Fun fact      : My first responsible-disclosure was on a Tuesday at 3 AM ☕
 ```
 
@@ -213,13 +214,32 @@ class DarshanChabbi:
 
 <br />
 
+<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ EXPERIENCE ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+
+## 💼 &nbsp; Experience
+
+| Role | Organisation | Dates |
+|---|---|---|
+| **Co-founder** | Quantum Ready Ltd · Guildford, UK | Aug 2026 – present |
+| AI Security Analyst | Quinine Cybersecurity Ltd · London | Jan 2026 – Jul 2026 |
+| AI Security & Governance Intern | Quinine Cybersecurity Ltd · London | Dec 2025 – Jan 2026 |
+| Web Application Security Researcher | Bugcrowd · Remote | Aug 2025 – Jan 2026 |
+| VAPT Analyst (intern) | DigiSec360° · Bengaluru | May 2025 – Jul 2025 |
+| Cyber Security Engineer | COE Security LLC · Remote | May 2025 – Jul 2025 |
+| Network Engineer (intern) | Consltek, Inc · Bengaluru | Jan 2025 – Feb 2025 |
+| Junior Software Engineer | Technoforte Software · Bengaluru | Sep 2024 – Dec 2024 |
+
+<sub>🎓 MSc Cyber Security, University of Surrey (2026–2027) · BE Electrical, Electronics & Communications, SDMCET (2020–2024)</sub>
+
+<br />
+
 <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ FEATURED PROJECTS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
 
 ## 🚀 &nbsp; Featured Projects
 
 ### ⚛️ &nbsp; Quantum Ready — founder
 
-> Post-quantum readiness for firms that keep secrets for decades. An outside-in scanner that issues **Ed25519-signed Snapshots**, an inside-out **Autopilot** that finds quantum-vulnerable crypto and gates CI on new findings, and a Rust **gateway** with hybrid **X25519MLKEM768** TLS, ML-KEM envelope encryption and an ML-DSA-signed Merkle ledger. Backed by the SVS accelerator. *(Core platform is private.)*
+> Post-quantum readiness for firms that keep secrets for decades. An outside-in scanner that issues **Ed25519-signed Snapshots**, an inside-out **Autopilot** that finds quantum-vulnerable crypto and gates CI on new findings, and a Rust **gateway** with hybrid **X25519MLKEM768** TLS, ML-KEM envelope encryption and an ML-DSA-signed Merkle ledger. Began as *Agile Mosca*, winner of the University of Surrey Hackathon 2026. Backed by the SVS accelerator. *(Core platform is private.)*
 
 <div align="center">
 
@@ -270,8 +290,10 @@ class DarshanChabbi:
 
 ### 🏆 Achievements
 
-- 🥇 **1st Place** — *SheHacksSurrey: Women in Cyber Hackathon* &nbsp;`(March 2026)`<br/><sub>Surrey Cyber Security Cluster · Royal Holloway, UoL · Biterra</sub>
-- 🥈 **2nd Place** — *24-Hour National Hackathon* &nbsp;`(July 2021)`<br/><sub>Nexenstial LLP</sub>
+- 🏆 **Prize winner** — *CyberHack 2026, National-Level Cyber Security Hackathon* &nbsp;`(June 2026)`<br/><sub>UWS London Cyber Club · built CVE.Translator (NVD + CISA KEV + EPSS) · £700 award</sub>
+- 🥇 **1st Place** — *SheHacksSurrey: Women in Cyber Hackathon* &nbsp;`(March 2026)`<br/><sub>Quantum threats challenge · Surrey Cyber Security Cluster · Royal Holloway, UoL · Biterra</sub>
+- 🥇 **Winner** — *University of Surrey Hackathon 2026* &nbsp;`(January 2026)`<br/><sub>Agile Mosca, a harvest-now-decrypt-later tool that became Quantum Ready Ltd</sub>
+- 🥈 **2nd Place** — *NAXATHON 1.0, 24-Hour National Hackathon* &nbsp;`(July 2021)`<br/><sub>Nexenstial LLP</sub>
 - 📖 **Published Research** — *"Electric Vehicle Battery Condition Monitoring System"* &nbsp;`(June 2024)`<br/><sub>IJEMR · Vol. 14, Issue 3 · Vandana Publications</sub>
 
 </td>
@@ -279,11 +301,12 @@ class DarshanChabbi:
 
 ### 📜 Certifications
 
-- 🎖️ **EC-Council C\|CT** — Certified Cybersecurity Technician
+- 🎖️ **EC-Council C\|CT** — Certified Cybersecurity Technician `(2026)`
 - 🎖️ **ISO/IEC 27001:2022 Auditing** — Mastermind
 - 🎖️ **Cyber Security & Ethical Hacking** — Boston Institute of Analytics
 - 🎖️ **Tata Cybersecurity Analyst Simulation** — Forage
-- 🎖️ **McKinsey Forward Program** — McKinsey & Co.
+- 🎖️ **McKinsey.org Forward Program** — McKinsey & Company
+- 🎖️ **Cybersecurity** — Cisco Networking Academy
 
 </td>
 </tr>
@@ -300,8 +323,11 @@ class DarshanChabbi:
 <a href="https://www.linkedin.com/in/darshanchabbi27">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="mailto:darshanchabbi271@gmail.com">
+<a href="mailto:darshanchabbi007@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://quantumready.uk">
+<img src="https://img.shields.io/badge/Quantum_Ready-0a0e27?style=for-the-badge&logoColor=00ff9f" alt="Quantum Ready"/>
 </a>
 <a href="https://github.com/DarshanC27">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
