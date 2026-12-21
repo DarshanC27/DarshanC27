@@ -176,10 +176,9 @@ open_to    : Research partnerships, pilots and security roles (UK & EU)
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DarshanC27&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=05070f&title_color=F5C518&icon_color=4FC3F7&text_color=c9d6ea&ring_color=4FC3F7" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=DarshanC27&show_icons=true&hide_border=true&count_private=true&bg_color=05070f&title_color=F5C518&icon_color=4FC3F7&text_color=c9d6ea&ring_color=4FC3F7" alt="GitHub stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarshanC27&layout=compact&hide_border=true&langs_count=8&bg_color=05070f&title_color=F5C518&text_color=c9d6ea" alt="Top languages"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DarshanC27&bg_color=05070f&color=c9d6ea&line=4FC3F7&point=F5C518&area=true&area_color=1f4fa8&hide_border=true" alt="Activity graph"/>
 
 </div>
 
