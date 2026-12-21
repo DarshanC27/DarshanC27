@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Darshan Chabbi — Co-founder at Quantum Ready · AI and LLM Security · Post-Quantum Readiness">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03050c"/>
+      <stop offset="0.55" stop-color="#0b1834"/>
+      <stop offset="1" stop-color="#16397a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#4fc3f7" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#4fc3f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7fd8ff"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <style>
+      .flash { animation: flash 7s infinite; }
+      .flash2 { animation: flash 7s infinite 3.4s; }
+      .pulse { animation: pulse 7s infinite; }
+      @keyframes flash {
+        0%, 88%, 100% { opacity: 0; }
+        89% { opacity: 1; } 90% { opacity: 0.15; } 91.5% { opacity: 0.95; } 94% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 88%, 100% { opacity: 0.55; }
+        89.5%, 91.5% { opacity: 1; }
+      }
+      .name { font: 700 64px Georgia, 'Times New Roman', serif; letter-spacing: 14px; fill: #eef5ff; }
+      .sub  { font: 400 19px 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 2.5px; fill: #9fc4e8; }
+      .rune { font: 400 22px 'Segoe UI Historic', 'Noto Sans Runic', serif; fill: #4fc3f7; opacity: 0.35; letter-spacing: 18px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#sky)"/>
+  <rect width="1200" height="300" fill="url(#glow)" class="pulse"/>
+
+  <!-- storm clouds -->
+  <g fill="#000000" opacity="0.35">
+    <ellipse cx="160" cy="18" rx="260" ry="60"/>
+    <ellipse cx="560" cy="6" rx="300" ry="52"/>
+    <ellipse cx="1010" cy="20" rx="290" ry="64"/>
+  </g>
+
+  <!-- whole-sky flash -->
+  <rect width="1200" height="300" fill="#bfe9ff" opacity="0" class="flash" style="mix-blend-mode:screen">
+  </rect>
+
+  <!-- left bolt -->
+  <g class="flash">
+    <path d="M128 0 L104 78 L132 82 L92 176 L148 92 L118 88 L150 0 Z" fill="#7fd8ff" filter="url(#soft)"/>
+    <path d="M128 0 L104 78 L132 82 L92 176 L148 92 L118 88 L150 0 Z" fill="url(#bolt)"/>
+  </g>
+  <!-- right bolt -->
+  <g class="flash2">
+    <path d="M1078 0 L1052 64 L1080 70 L1036 150 L1098 78 L1068 72 L1100 0 Z" fill="#7fd8ff" filter="url(#soft)"/>
+    <path d="M1078 0 L1052 64 L1080 70 L1036 150 L1098 78 L1068 72 L1100 0 Z" fill="url(#bolt)"/>
+  </g>
+
+  <!-- static bolt mark above the name -->
+  <path d="M606 52 L590 92 L604 94 L592 124 L616 86 L602 84 L614 52 Z" fill="#f5c518"/>
+
+  <text x="600" y="186" text-anchor="middle" class="name">DARSHAN CHABBI</text>
+  <line x1="330" y1="208" x2="870" y2="208" stroke="#4fc3f7" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="600" y="240" text-anchor="middle" class="sub">CO-FOUNDER @ QUANTUM READY  ·  AI &amp; LLM SECURITY  ·  POST-QUANTUM READINESS</text>
+  <text x="600" y="282" text-anchor="middle" class="rune">ᚦ ᛟ ᚱ ᚦ ᛟ ᚱ</text>
+</svg>
